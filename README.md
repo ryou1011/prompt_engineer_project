@@ -1,0 +1,1 @@
+This project will turn basic prompts into stronger prompts
